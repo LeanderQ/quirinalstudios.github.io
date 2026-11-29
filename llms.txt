@@ -1,0 +1,15 @@
+# Quirinal Studios
+
+> Independent studio making subscription-free iOS apps and games.
+
+## Apps
+
+- [Dice With the Universe](https://quirinalstudios.com/dice-with-the-universe/): a Farkle dice-builder for history lovers, for iPhone. Push your luck or bank your points against 15 bosses, from the First Shaman to the Last Council, and win a die from each. 60 matches across 15 periods of history, with 27 endings. The tutorial and all of Period 1 are free; a one-time purchase of $4.99 CAD unlocks the rest. No subscription, no ads.
+- [Basic Reader](https://quirinalstudios.com/basic-reader/): an RSS and Atom reader for iPhone, iPad, and Mac. Free to download, with no account or subscription and an optional one-time purchase of $4.99 CAD.
+
+## More
+
+- [FAQ](https://quirinalstudios.com/faq/): platforms, pricing, supported feed formats, and use of generative AI
+- [News](https://quirinalstudios.com/news/): release notes and announcements
+- [Support](https://quirinalstudios.com/support/): how to get help
+- [Privacy Policy](https://quirinalstudios.com/privacy/): what the apps and website collect

@@ -25,4 +25,4 @@ Turn it on and articles you scroll past are marked read for you, in one batch, o
 - Those bulk changes can be undone with a shake.
 - Fixed the lead image showing twice at the top of some full articles.
 
-Full Articles and Mark as Read on Scroll are part of the one-time Full unlock.
+Full Articles and Mark as Read on Scroll are part of the one-time Full unlock ($4.99 CAD).
