@@ -425,6 +425,9 @@ layout: null
     .app-news { margin-top: 56px; }
     .app-news ul { list-style: none; padding: 0; margin: 0 0 56px; }
     .app-news li { padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .hero-audience { margin-top: 10px; font-size: 1.15rem; font-weight: 600; color: var(--text); text-shadow: 0 1px 12px rgba(0, 0, 0, 0.7); }
+    .hero-note { margin-top: 10px; font-size: 0.85rem; color: var(--text); text-shadow: 0 1px 12px rgba(0, 0, 0, 0.7); }
+    .hero-more, .cta-faq a { display: inline-block; margin-top: 12px; font-size: 0.95rem; text-decoration: underline; color: var(--text); }
   </style>
   <link rel="alternate" type="application/atom+xml" title="Quirinal Studios" href="/feed.xml" />
   <link rel="alternate" type="application/atom+xml" title="Dice With the Universe news" href="/feed/dice-with-the-universe.xml" />
@@ -444,15 +447,18 @@ layout: null
     </div>
     <div class="hero-inner">
       <div class="app-icon">
-        <img src="../images/DiceWithTheUniverse Icon.jpeg" width="1024" height="1024" alt="Dice With the Universe icon" />
+        <img src="/images/dice-icon-240.jpg" width="240" height="240" alt="Dice With the Universe icon" />
       </div>
       <h1>Dice with the Universe</h1>
+      <p class="hero-audience">A Farkle dice-builder for history lovers.</p>
       <p class="tagline">God doesn't play dice with the universe. You do.</p>
       <p class="hero-desc">
-        A physics-based Farkle strategy campaign. Roll against 15 of history's greatest minds —
-        from the First Shaman to the Last Council — and build a dice collection worthy of the ages.
+        Push your luck or bank your points against 15 bosses, from the First Shaman to the Last Council,
+        and win a die from each. Every roll is driven by dice physics.
       </p>
       <a class="hero-btn" href="https://apps.apple.com/app/id6781077479">Download on the App Store</a>
+      <p class="hero-note">Free to start on iPhone.</p>
+      <p><a class="hero-more" href="#pricing">See what's included ↓</a></p>
       <div class="ipip-badge">
         <a href="https://ipip.fyi/apps/dice-with-the-universe?ref=badge"><img src="https://ipip.fyi/badge/dice-with-the-universe.svg?theme=dark" alt="Dice with the Universe on iPip" width="220" height="56"></a>
       </div>
@@ -503,7 +509,7 @@ layout: null
     <section class="features">
       <p class="section-label">Features</p>
       <h2 class="section-title">Strategy hiding inside every roll</h2>
-      <p class="section-body">Farkle is deceptively simple: push your luck or bank your points. The catch? Every opponent has a different risk appetite — and so do their dice.</p>
+      <p class="section-body">Farkle is deceptively simple: push your luck or bank your points. The catch? Every opponent has a different risk appetite — and so do their dice. Scoring starts from classic Farkle, and new dice bring new rules.</p>
 
       <div class="features-grid">
         <div class="feature">
@@ -587,7 +593,7 @@ layout: null
     </section>
 
     <!-- ── Pricing ── -->
-    <section class="pricing">
+    <section class="pricing" id="pricing">
       <p class="section-label">Free to start</p>
       <h2 class="section-title">Play the first period free. Pay once for the rest.</h2>
       <p class="section-body">Dice With the Universe is a free download with a single one-time purchase. No subscription, no ads, no tracking.</p>
@@ -623,6 +629,7 @@ layout: null
         </svg>
         Download on the App Store
       </a>
+      <p class="cta-faq"><a href="/faq/#dice-with-the-universe">Read the FAQ</a></p>
     </section>
 
     <section class="app-news">
