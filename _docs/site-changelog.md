@@ -12,6 +12,7 @@ Newest first within each section. Commit codes refer to this repository.
 | Nov 13 | Basic Reader 1.4 news post | c10db18 |
 | Nov 26 | iPip badges and home page formatting | 6f6b8ff to 0f1e677 |
 | Nov 29 | $4.99 CAD shown with one-time purchases on both app pages, the FAQ and news posts | 4ff01e2 |
+| Nov 29 | Basic Reader page: platform title, price and requirement note, links to paid features and FAQ, purchase help, closing download box, app structured data, smaller icon; removed an iCloud sync claim from a free feature; FAQ platform answer includes iPad and Mac; no OS version numbers | This commit |
 
 ## Analytics and privacy
 

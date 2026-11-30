@@ -6,7 +6,7 @@ layout: null
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Basic Reader — Clean RSS Reading, No Subscription</title>
+  <title>Basic Reader — RSS Reader for iPhone, iPad, and Mac</title>
   <link rel="canonical" href="https://quirinalstudios.com/basic-reader/" />
   <script type="application/ld+json">
   {
@@ -25,7 +25,7 @@ layout: null
   <meta name="description" content="Basic Reader is an RSS reader for iPhone, iPad, and Mac. Free to download, with no account or subscription and an optional one-time purchase of $4.99 CAD." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Quirinal Studios" />
-  <meta property="og:title" content="Basic Reader — Clean RSS Reading, No Subscription" />
+  <meta property="og:title" content="Basic Reader — RSS Reader for iPhone, iPad, and Mac" />
   <meta property="og:description" content="Basic Reader is an RSS reader for iPhone, iPad, and Mac. Free to download, with no account or subscription and an optional one-time purchase of $4.99 CAD." />
   <meta property="og:url" content="https://quirinalstudios.com/basic-reader/" />
   <meta property="og:image" content="https://quirinalstudios.com/images/og/basic-reader.jpg" />
@@ -36,8 +36,40 @@ layout: null
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Basic Reader",
+    "description": "Basic Reader is an RSS reader for iPhone, iPad, and Mac. Free to download, with no account or subscription and an optional one-time purchase of $4.99 CAD.",
+    "url": "https://quirinalstudios.com/basic-reader/",
+    "image": "https://quirinalstudios.com/images/og/basic-reader.jpg",
+    "applicationCategory": "NewsApplication",
+    "operatingSystem": "iOS, iPadOS, macOS",
+    "installUrl": "https://apps.apple.com/app/id6781077283",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free download",
+        "price": "0",
+        "priceCurrency": "CAD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Core Unlock",
+        "price": "4.99",
+        "priceCurrency": "CAD"
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Quirinal Studios",
+      "url": "https://quirinalstudios.com"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "WebPage",
-    "headline": "Basic Reader — Clean RSS Reading, No Subscription",
+    "headline": "Basic Reader — RSS Reader for iPhone, iPad, and Mac",
     "url": "https://quirinalstudios.com/basic-reader/",
     "mainEntityOfPage": "https://quirinalstudios.com/basic-reader/",
     "image": "https://quirinalstudios.com/images/og/basic-reader.jpg"
@@ -405,6 +437,12 @@ layout: null
     .app-news { margin-top: 56px; }
     .app-news ul { list-style: none; padding: 0; margin: 0 0 56px; }
     .app-news li { padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .hero-note { margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
+    .more-link { display: inline-block; margin-top: 12px; font-size: 0.95rem; color: var(--text); text-decoration: underline; }
+    .purchase-note { margin-top: 18px; font-size: 0.85rem; color: var(--muted); }
+    .closing-cta { margin-top: 56px; padding: 32px 24px; text-align: center; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; }
+    .closing-cta h2 { font-size: 1.4rem; margin-bottom: 8px; }
+    .closing-cta p:not(:last-child) { color: var(--muted); margin-bottom: 20px; }
   </style>
   <link rel="alternate" type="application/atom+xml" title="Quirinal Studios" href="/feed.xml" />
   <link rel="alternate" type="application/atom+xml" title="Basic Reader news" href="/feed/basic-reader.xml" />
@@ -419,7 +457,7 @@ layout: null
 
   <!-- ── Hero ── -->
   <header>
-    <div class="app-icon"><img src="/images/BasicReader Icon.jpeg" width="1024" height="1024" alt="Basic Reader icon" /></div>
+    <div class="app-icon"><img src="/images/basic-reader-icon-240.jpg" width="240" height="240" alt="Basic Reader icon" /></div>
     <h1>Basic Reader</h1>
     <p class="subtitle">
       A fast, focused RSS reader for iPhone, iPad, and Mac.<br>
@@ -428,6 +466,8 @@ layout: null
     <div class="cta-row">
       <a class="btn-primary" href="https://apps.apple.com/app/id6781077283">Download on the App Store</a>
     </div>
+    <p class="hero-note">Free to download. $4.99 CAD unlocks the rest. Requires iOS or macOS.</p>
+    <p><a class="more-link" href="#unlock">See what's included ↓</a></p>
     <div class="ipip-badge">
       <a href="https://ipip.fyi/apps/basic-reader?ref=badge"><img src="https://ipip.fyi/badge/basic-reader.svg?theme=dark" alt="Basic Reader on iPip" width="220" height="56"></a>
     </div>
@@ -482,7 +522,7 @@ layout: null
       <div class="feature">
         <div class="icon">⭐️</div>
         <h3>Starred Articles</h3>
-        <p>Star any article to save it for later. Starred articles sync across all your devices via iCloud.</p>
+        <p>Star any article to save it for later.</p>
       </div>
       <div class="feature">
         <div class="icon">💻</div>
@@ -521,7 +561,7 @@ layout: null
       </div>
     </div>
 
-    <h3 class="group-heading">Unlocked with one purchase</h3>
+    <h3 class="group-heading" id="unlock">Unlocked with one purchase</h3>
     <p class="group-subtext">A single one-time purchase of $4.99 CAD — never a subscription — unlocks everything below.</p>
 
     <div class="features">
@@ -576,6 +616,8 @@ layout: null
         <p>Feeds, folders, filter rules, read status, and preferences sync automatically across all your devices via iCloud — no account required beyond your Apple ID.</p>
       </div>
     </div>
+
+    <p class="purchase-note">Purchases and refunds are handled by Apple. Already unlocked it? Use Restore Purchases. Need help? <a href="/support/">Contact support</a>.</p>
 
     <!-- ── Second screenshot ── -->
     <div class="screenshot-block" style="margin-top: 32px; aspect-ratio: 4/3;">
@@ -673,6 +715,13 @@ layout: null
         <p>Disable automatic image loading to block tracking pixels and cut data usage.</p>
       </div>
     </div>
+
+    <section class="closing-cta">
+      <h2>Ready to start reading?</h2>
+      <p>Basic Reader is free to download for iPhone, iPad, and Mac. A single one-time purchase of $4.99 CAD unlocks the rest.</p>
+      <a class="btn-primary" href="https://apps.apple.com/app/id6781077283">Download on the App Store</a>
+      <p><a class="more-link" href="/faq/#basic-reader">Read the FAQ</a></p>
+    </section>
 
     <section class="app-news">
       <p class="section-label">News</p>
